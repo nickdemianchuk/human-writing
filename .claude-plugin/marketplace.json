@@ -1,0 +1,12 @@
+{
+  "name": "human-writing",
+  "description": "Writing plugins for Claude Code agents.",
+  "owner": { "name": "nickdemianchuk", "url": "https://github.com/nickdemianchuk" },
+  "plugins": [
+    {
+      "name": "human-writing",
+      "source": "./",
+      "description": "Helps agents write specific, plain prose without common AI writing habits."
+    }
+  ]
+}
