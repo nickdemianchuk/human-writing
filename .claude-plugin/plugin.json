@@ -1,7 +1,7 @@
 {
   "name": "human-writing",
   "displayName": "Human Writing",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Helps agents write specific, plain prose without the habits listed in Wikipedia's \"Signs of AI writing\" guide.",
   "author": { "name": "nickdemianchuk", "url": "https://github.com/nickdemianchuk" },
   "homepage": "https://github.com/nickdemianchuk/human-writing",

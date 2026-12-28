@@ -14,6 +14,8 @@ synonyms leaves the text just as empty, so fix the content first and the wording
 
 1. Know who is reading, what they need, and what form they expect. If the user or project
    has a style guide or existing writing in the same voice, match that over anything here.
+   If a skill for a specific format is also loaded, such as one for resumes, follow it on
+   structure and format. The rules here on facts and plain wording still apply.
 2. List the facts you have: names, numbers, dates, causes, quotes. The draft is built from
    these. If the list is thin, look things up or ask, or write something shorter.
 3. Never invent a fact, source, quote, link, anecdote or personal experience to make text
